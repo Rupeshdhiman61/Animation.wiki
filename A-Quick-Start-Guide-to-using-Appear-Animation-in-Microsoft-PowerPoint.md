@@ -15,7 +15,7 @@ A slideshow is the demonstration of presentation slides sequentially in a full-s
 
 # Tasks
 
-## How to add Appear animation in PowerPoint?
+## Task 1: How to add Appear animation in PowerPoint?
 
 **Short Description** - Here you will learn how to add **Appear** Animation in a Microsoft PowerPoint slide for making your presentation more appealing to the users.
 
@@ -28,6 +28,23 @@ A slideshow is the demonstration of presentation slides sequentially in a full-s
 ![Animation1](https://user-images.githubusercontent.com/49027975/95010856-4df23e80-064a-11eb-987a-4450d50670fe.png) 
 
 4. Choose **Appear** animation and click on it to activate. 
+
+![Appear Animation](https://user-images.githubusercontent.com/49027975/95011569-408b8300-064f-11eb-8e71-09c6f0d2c9bc.png)
+
+5.	Now press **F5** on your keyboard to start **Slideshow** on your screen to see **Appear** animation in operation.
+
+## Result:
+
+You will be able to add **Appear** animation in your Microsoft PowerPoint presentation slide.
+
+## Task 2: How to Remove **Appear** animation type in PowerPoint?
+
+**Short Description** - Here you will learn how to remove **Appear** Animation from a Microsoft PowerPoint slide.
+
+1.	Open Microsoft PowerPoint slide from where you want to remove **Appear** animation. 
+
+2.	Click **Animation Panel**. The Animation Panel window will popup on the right-hand side of your screen. 
+
 
 
 
