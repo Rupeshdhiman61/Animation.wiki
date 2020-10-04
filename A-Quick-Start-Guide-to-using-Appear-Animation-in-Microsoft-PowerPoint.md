@@ -49,6 +49,28 @@ You will be able to add **Appear** animation in your Microsoft PowerPoint presen
 
 3.	Select the Animation you want to remove by clicking on it.
 
+![Animation Pane](https://user-images.githubusercontent.com/49027975/95012829-4ab27f00-0659-11eb-8dd0-2e5491e3cbc1.png)
+
+4.	Click on ![Symbol 1](https://user-images.githubusercontent.com/49027975/95012663-15596180-0658-11eb-91d9-818d601fc4df.png) symbol. 
+
+![Symbol dropdown](https://user-images.githubusercontent.com/49027975/95012810-28206600-0659-11eb-9a97-29cbe422d512.png)
+
+5.	Click **Remove** to remove the animation.
+
+![Remove Animation](https://user-images.githubusercontent.com/49027975/95012821-379faf00-0659-11eb-90e4-91f9ea12c08d.png)
+
+## Result:
+
+You will be able to remove **Appear** animation from your Microsoft PowerPoint presentation slide.
+
+# Reference: 
+
+## Useful components when using animations
+
+
+
+
+
 
 
 
