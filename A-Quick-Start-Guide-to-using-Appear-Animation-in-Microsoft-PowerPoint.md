@@ -37,7 +37,7 @@ A slideshow is the demonstration of presentation slides sequentially in a full-s
 
 You will be able to add **Appear** animation in your Microsoft PowerPoint presentation slide.
 
-## Task 2: How to Remove **Appear** animation type in PowerPoint?
+## Task 2: How to Remove **Appear** animation in PowerPoint?
 
 **Short Description** - Here you will learn how to remove **Appear** Animation from a Microsoft PowerPoint slide.
 
