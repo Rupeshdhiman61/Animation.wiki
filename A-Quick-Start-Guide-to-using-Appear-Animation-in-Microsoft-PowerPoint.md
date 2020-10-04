@@ -55,7 +55,7 @@ You will be able to add **Appear** animation in your Microsoft PowerPoint presen
 
 ![Symbol dropdown](https://user-images.githubusercontent.com/49027975/95012810-28206600-0659-11eb-9a97-29cbe422d512.png)
 
-5.	Click **Remove** to remove the animation.
+5.	Click on **Remove** to remove the animation.
 
 ![Remove Animation](https://user-images.githubusercontent.com/49027975/95012821-379faf00-0659-11eb-90e4-91f9ea12c08d.png)
 
