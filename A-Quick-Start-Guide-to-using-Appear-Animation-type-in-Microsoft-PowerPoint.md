@@ -25,6 +25,10 @@ A slideshow is the demonstration of presentation slides sequentially in a full-s
 2.	Select the text or object by bringing the cursor and clicking on it.
 3.	In the _Toolbar_, click on **Animations**. 
 
+![Animation1](https://user-images.githubusercontent.com/49027975/95010856-4df23e80-064a-11eb-987a-4450d50670fe.png) 
+
+4. Choose **Appear** animation and click on it to activate. 
+
 
 
 
