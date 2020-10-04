@@ -27,7 +27,7 @@ A slideshow is the demonstration of presentation slides sequentially in a full-s
 
 ![Animation1](https://user-images.githubusercontent.com/49027975/95010856-4df23e80-064a-11eb-987a-4450d50670fe.png) 
 
-4. Choose **Appear** animation and click on it to activate. 
+4.     Choose **Appear** animation and click on it to activate. 
 
 ![Appear Animation](https://user-images.githubusercontent.com/49027975/95011569-408b8300-064f-11eb-8e71-09c6f0d2c9bc.png)
 
