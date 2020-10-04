@@ -43,7 +43,7 @@ You will be able to add **Appear** animation in your Microsoft PowerPoint presen
 
 1.	Open Microsoft PowerPoint slide from where you want to remove **Appear** animation. 
 
-2.	Click **Animation Panel**. The Animation Panel window will popup on the right-hand side of your screen. 
+2.	Click **Animation Pane**. The Animation Pane window will popup on the right-hand side of your screen. 
 
 
 
