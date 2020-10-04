@@ -67,7 +67,7 @@ You will be able to remove **Appear** animation from your Microsoft PowerPoint p
 
 ## Useful components when using animations
 
-
+![Useful components](https://user-images.githubusercontent.com/49027975/95013269-daa5f800-065c-11eb-9561-ec80611f888e.png)
 
 
 
