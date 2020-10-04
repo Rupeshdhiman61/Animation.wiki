@@ -45,6 +45,10 @@ You will be able to add **Appear** animation in your Microsoft PowerPoint presen
 
 2.	Click **Animation Pane**. The Animation Pane window will popup on the right-hand side of your screen. 
 
+![Animation Panel](https://user-images.githubusercontent.com/49027975/95012825-438b7100-0659-11eb-8358-e42e005a695c.png) 
+
+3.	Select the Animation you want to remove by clicking on it.
+
 
 
 
