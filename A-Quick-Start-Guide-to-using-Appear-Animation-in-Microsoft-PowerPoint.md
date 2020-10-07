@@ -47,7 +47,7 @@ The animation you have added with the **Appear** animation effect can now be pla
 
 ![Animation Panel](https://user-images.githubusercontent.com/49027975/95012825-438b7100-0659-11eb-8358-e42e005a695c.png) 
 
-3.	Select the Animation you want to remove by clicking on it.
+3.	Select the animation you want to remove by clicking on it.
 
 ![Animation Pane](https://user-images.githubusercontent.com/49027975/95012829-4ab27f00-0659-11eb-8dd0-2e5491e3cbc1.png)
 
